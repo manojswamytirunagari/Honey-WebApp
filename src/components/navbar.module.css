@@ -1,0 +1,10 @@
+.nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--border);z-index:50}
+.wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em}
+.brandMark{width:28px;height:28px;border-radius:6px;background:var(--black)}
+.menu{display:none;gap:24px;align-items:center}
+.iconBtn{background:transparent;border:none;cursor:pointer}
+.hamburger{display:inline-flex}
+@media(min-width:1024px){ .menu{display:flex} .hamburger{display:none} }
+.link{font-weight:500}
+.cta{border:1px solid var(--border);padding:8px 12px;border-radius:12px}
